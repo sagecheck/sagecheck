@@ -1,4 +1,4 @@
-# 👋 Olá, eu sou Alan Sales
+# Sage (Alan Sales), DESENVOLVEDOR WEB/MOBILE/FLUTTER.
 
 ### 💻 Desenvolvedor de Aplicativos | Flutter & Web
 
@@ -8,7 +8,7 @@ Atualmente venho trabalhando principalmente com **Flutter, Dart, Supabase, Postg
 
 ---
 
-## 🚀 Tecnologias
+## Tecnologias
 
 ### Desenvolvimento
 
@@ -38,7 +38,7 @@ Atualmente venho trabalhando principalmente com **Flutter, Dart, Supabase, Postg
 
 ---
 
-## 🎵 Projeto em destaque
+## Projeto em destaque
 
 ### SageHUB
 
@@ -46,14 +46,14 @@ O **SageHUB** é uma plataforma em desenvolvimento voltada para a organização 
 
 O projeto reúne diferentes áreas da gestão artística em uma única aplicação, incluindo recursos para:
 
-* 🎵 Organização de músicas e projetos
-* 🚀 Planejamento de lançamentos
-* 🎤 Gestão de shows
-* 👥 Organização de equipe
-* 📅 Calendário
-* 📁 Gerenciamento de arquivos
-* 🔐 Autenticação e controle de acesso
-* ☁️ Armazenamento privado de mídia
+* Organização de músicas e projetos
+* Planejamento de lançamentos
+* Gestão de shows
+* Organização de equipe
+* Calendário
+* Gerenciamento de arquivos
+* Autenticação e controle de acesso
+* Armazenamento privado de mídia
 
 **Tecnologias utilizadas:**
 
@@ -63,7 +63,7 @@ O projeto reúne diferentes áreas da gestão artística em uma única aplicaç�
 
 ---
 
-## 🌱 Atualmente
+## Atualmente
 
 Estou aprimorando minhas habilidades em desenvolvimento de software e construindo projetos reais para expandir meu conhecimento em:
 
@@ -77,13 +77,13 @@ Estou aprimorando minhas habilidades em desenvolvimento de software e construind
 
 ---
 
-## 🎯 Objetivo
+## Objetivo
 
 Busco oportunidades para atuar como desenvolvedor, participar de projetos reais, continuar evoluindo tecnicamente e contribuir na construção de produtos digitais.
 
 ---
 
-## 📫 Contato
+## Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Alan%20Sales-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/sagecheck)
 
